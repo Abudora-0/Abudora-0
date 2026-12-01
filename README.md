@@ -16,7 +16,7 @@
 
 <br>
 
-<sub><i>😶‍🌫️ 18° and smoggy haze over lahore right now, lamp on, second coffee poured</i></sub>
+<sub><i>😶‍🌫️ 20° and smoggy haze over lahore right now, the lamp is off and the kettle is on</i></sub>
 
 </div>
 
@@ -138,12 +138,12 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 ### 🌙 &nbsp;now brewing
 
-- <code>4d ago</code> ☕ poured **9** commits into [Aab-e-Panah](https://github.com/Abudora-0/Aab-e-Panah)
-- <code>14d ago</code> ☕ poured **25** commits into [Hamnawa](https://github.com/Abudora-0/Hamnawa)
-- <code>17d ago</code> ⭐ starred [takeoff-launcher](https://github.com/akiraeng/takeoff-launcher)
-- <code>22d ago</code> ☕ poured **7** commits into [Aab-e-Panah](https://github.com/Abudora-0/Aab-e-Panah)
-- <code>23d ago</code> ☕ poured **6** commits into [Hamnawa](https://github.com/Abudora-0/Hamnawa)
-- <code>23d ago</code> ⭐ starred [TwinDesk](https://github.com/InukaAsith/TwinDesk)
+- <code>5d ago</code> ☕ poured **9** commits into [Aab-e-Panah](https://github.com/Abudora-0/Aab-e-Panah)
+- <code>15d ago</code> ☕ poured **25** commits into [Hamnawa](https://github.com/Abudora-0/Hamnawa)
+- <code>18d ago</code> ⭐ starred [takeoff-launcher](https://github.com/akiraeng/takeoff-launcher)
+- <code>23d ago</code> ☕ poured **7** commits into [Aab-e-Panah](https://github.com/Abudora-0/Aab-e-Panah)
+- <code>24d ago</code> ☕ poured **6** commits into [Hamnawa](https://github.com/Abudora-0/Hamnawa)
+- <code>24d ago</code> ⭐ starred [TwinDesk](https://github.com/InukaAsith/TwinDesk)
 
 <br>
 
@@ -180,6 +180,6 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 <img src="https://komarev.com/ghpvc/?username=Abudora-0&label=visitors%20warmed%20up&color=f6c177&style=flat-square&labelColor=2a2540" alt="profile visitors">
 
-<sub>last brewed at 6:41 pm pkt, nov 30, 2026 · the window follows the real time and weather in lahore ☕</sub>
+<sub>last brewed at 10:47 am pkt, dec 1, 2026 · the window follows the real time and weather in lahore ☕</sub>
 
 </div>

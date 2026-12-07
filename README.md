@@ -16,7 +16,7 @@
 
 <br>
 
-<sub><i>😶‍🌫️ 11° and smoggy haze over lahore right now, the lamp is off and the kettle is on</i></sub>
+<sub><i>😶‍🌫️ 19° and smoggy haze over lahore right now, a good time for deep work</i></sub>
 
 </div>
 
@@ -139,10 +139,10 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 ### 🌙 &nbsp;now brewing
 
-- <code>10h ago</code> ☕ poured **2** commits into [Kernal](https://github.com/Abudora-0/Kernal)
-- <code>20h ago</code> 🌤️ opened up [Warren](https://github.com/Abudora-0/Warren) to the world
+- <code>18h ago</code> ☕ poured **2** commits into [Kernal](https://github.com/Abudora-0/Kernal)
+- <code>1d ago</code> 🌤️ opened up [Warren](https://github.com/Abudora-0/Warren) to the world
 - <code>2d ago</code> ☕ poured **17** commits into [Aab-e-Panah](https://github.com/Abudora-0/Aab-e-Panah)
-- <code>5d ago</code> ☕ poured **10** commits into [Hamnawa](https://github.com/Abudora-0/Hamnawa)
+- <code>6d ago</code> ☕ poured **10** commits into [Hamnawa](https://github.com/Abudora-0/Hamnawa)
 - <code>6d ago</code> ☕ poured **19** commits into [Aab-e-Panah](https://github.com/Abudora-0/Aab-e-Panah)
 - <code>21d ago</code> ☕ poured **3** commits into [Hamnawa](https://github.com/Abudora-0/Hamnawa)
 
@@ -181,6 +181,6 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 <img src="https://komarev.com/ghpvc/?username=Abudora-0&label=visitors%20warmed%20up&color=f6c177&style=flat-square&labelColor=2a2540" alt="profile visitors">
 
-<sub>last brewed at 5:14 am pkt, dec 7, 2026 · the window follows the real time and weather in lahore ☕</sub>
+<sub>last brewed at 1:28 pm pkt, dec 7, 2026 · the window follows the real time and weather in lahore ☕</sub>
 
 </div>

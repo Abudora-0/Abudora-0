@@ -16,7 +16,7 @@
 
 <br>
 
-<sub><i>😶‍🌫️ 13° and smoggy haze over lahore right now, the cat is asleep and the code is flowing</i></sub>
+<sub><i>😶‍🌫️ 11° and smoggy haze over lahore right now, the lamp is off and the kettle is on</i></sub>
 
 </div>
 
@@ -139,12 +139,12 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 ### 🌙 &nbsp;now brewing
 
-- <code>13h ago</code> 🌤️ opened up [Warren](https://github.com/Abudora-0/Warren) to the world
-- <code>1d ago</code> ☕ poured **17** commits into [Aab-e-Panah](https://github.com/Abudora-0/Aab-e-Panah)
+- <code>10h ago</code> ☕ poured **2** commits into [Kernal](https://github.com/Abudora-0/Kernal)
+- <code>20h ago</code> 🌤️ opened up [Warren](https://github.com/Abudora-0/Warren) to the world
+- <code>2d ago</code> ☕ poured **17** commits into [Aab-e-Panah](https://github.com/Abudora-0/Aab-e-Panah)
 - <code>5d ago</code> ☕ poured **10** commits into [Hamnawa](https://github.com/Abudora-0/Hamnawa)
-- <code>5d ago</code> ☕ poured **19** commits into [Aab-e-Panah](https://github.com/Abudora-0/Aab-e-Panah)
-- <code>20d ago</code> ☕ poured **25** commits into [Hamnawa](https://github.com/Abudora-0/Hamnawa)
-- <code>23d ago</code> ⭐ starred [takeoff-launcher](https://github.com/akiraeng/takeoff-launcher)
+- <code>6d ago</code> ☕ poured **19** commits into [Aab-e-Panah](https://github.com/Abudora-0/Aab-e-Panah)
+- <code>21d ago</code> ☕ poured **3** commits into [Hamnawa](https://github.com/Abudora-0/Hamnawa)
 
 <br>
 
@@ -181,6 +181,6 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 <img src="https://komarev.com/ghpvc/?username=Abudora-0&label=visitors%20warmed%20up&color=f6c177&style=flat-square&labelColor=2a2540" alt="profile visitors">
 
-<sub>last brewed at 10:52 pm pkt, dec 6, 2026 · the window follows the real time and weather in lahore ☕</sub>
+<sub>last brewed at 5:14 am pkt, dec 7, 2026 · the window follows the real time and weather in lahore ☕</sub>
 
 </div>

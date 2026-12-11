@@ -16,7 +16,7 @@
 
 <br>
 
-<sub><i>✨ 13° and clear skies over lahore right now, the cat is asleep and the code is flowing</i></sub>
+<sub><i>🌦️ 18° and soft drizzle over lahore right now, a good time for deep work</i></sub>
 
 </div>
 
@@ -143,12 +143,12 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 ### 🌙 &nbsp;now brewing
 
-- <code>3h ago</code> 📦 released **v0.2.0** of [Fettle](https://github.com/Abudora-0/Fettle)
-- <code>13h ago</code> 📦 released **v0.6.0** of [Pluck](https://github.com/Abudora-0/Pluck)
-- <code>14h ago</code> 📦 released **v0.5.0** of [Pluck](https://github.com/Abudora-0/Pluck)
-- <code>14h ago</code> 📦 released **v1.1.0** of [Warren](https://github.com/Abudora-0/Warren)
-- <code>16h ago</code> 📦 released **v1.2.0** of [binbo](https://github.com/Abudora-0/binbo)
-- <code>1d ago</code> 📦 released **v0.1.0** of [Emend](https://github.com/Abudora-0/Emend)
+- <code>18h ago</code> 📦 released **v0.2.0** of [Fettle](https://github.com/Abudora-0/Fettle)
+- <code>1d ago</code> 📦 released **v0.6.0** of [Pluck](https://github.com/Abudora-0/Pluck)
+- <code>1d ago</code> 📦 released **v0.5.0** of [Pluck](https://github.com/Abudora-0/Pluck)
+- <code>1d ago</code> 📦 released **v1.1.0** of [Warren](https://github.com/Abudora-0/Warren)
+- <code>1d ago</code> 📦 released **v1.2.0** of [binbo](https://github.com/Abudora-0/binbo)
+- <code>2d ago</code> 📦 released **v0.1.0** of [Emend](https://github.com/Abudora-0/Emend)
 
 <br>
 
@@ -185,6 +185,6 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 <img src="https://komarev.com/ghpvc/?username=Abudora-0&label=visitors%20warmed%20up&color=f6c177&style=flat-square&labelColor=2a2540" alt="profile visitors">
 
-<sub>last brewed at 11:11 pm pkt, dec 10, 2026 · the window follows the real time and weather in lahore ☕</sub>
+<sub>last brewed at 2:15 pm pkt, dec 11, 2026 · the window follows the real time and weather in lahore ☕</sub>
 
 </div>

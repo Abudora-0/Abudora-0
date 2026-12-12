@@ -16,7 +16,7 @@
 
 <br>
 
-<sub><i>😶‍🌫️ 9° and smoggy haze over lahore right now, the lamp is off and the kettle is on</i></sub>
+<sub><i>😶‍🌫️ 12° and smoggy haze over lahore right now, the cat is asleep and the code is flowing</i></sub>
 
 </div>
 
@@ -143,12 +143,12 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 ### 🌙 &nbsp;now brewing
 
-- <code>1d ago</code> 📦 released **v0.2.0** of [Fettle](https://github.com/Abudora-0/Fettle)
-- <code>2d ago</code> 📦 released **v0.6.0** of [Pluck](https://github.com/Abudora-0/Pluck)
-- <code>2d ago</code> ☕ poured **1** commit into [Pluck](https://github.com/Abudora-0/Pluck)
-- <code>2d ago</code> 📦 released **v0.5.0** of [Pluck](https://github.com/Abudora-0/Pluck)
-- <code>2d ago</code> ☕ poured **1** commit into [Warren](https://github.com/Abudora-0/Warren)
-- <code>2d ago</code> 📦 released **v1.1.0** of [Warren](https://github.com/Abudora-0/Warren)
+- <code>5h ago</code> 📦 released **v0.2.0** of [Emend](https://github.com/Abudora-0/Emend)
+- <code>2d ago</code> 📦 released **v0.2.0** of [Fettle](https://github.com/Abudora-0/Fettle)
+- <code>2d ago</code> ☕ poured **4** commits into [Fettle](https://github.com/Abudora-0/Fettle)
+- <code>3d ago</code> 📦 released **v0.6.0** of [Pluck](https://github.com/Abudora-0/Pluck)
+- <code>3d ago</code> ☕ poured **1** commit into [Pluck](https://github.com/Abudora-0/Pluck)
+- <code>3d ago</code> 📦 released **v0.5.0** of [Pluck](https://github.com/Abudora-0/Pluck)
 
 <br>
 
@@ -185,6 +185,6 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 <img src="https://komarev.com/ghpvc/?username=Abudora-0&label=visitors%20warmed%20up&color=f6c177&style=flat-square&labelColor=2a2540" alt="profile visitors">
 
-<sub>last brewed at 7:36 am pkt, dec 12, 2026 · the window follows the real time and weather in lahore ☕</sub>
+<sub>last brewed at 11:13 pm pkt, dec 12, 2026 · the window follows the real time and weather in lahore ☕</sub>
 
 </div>

@@ -16,7 +16,7 @@
 
 <br>
 
-<sub><i>😶‍🌫️ 18° and smoggy haze over lahore right now, a good time for deep work</i></sub>
+<sub><i>😶‍🌫️ 9° and smoggy haze over lahore right now, the lamp is off and the kettle is on</i></sub>
 
 </div>
 
@@ -143,12 +143,12 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 ### 🌙 &nbsp;now brewing
 
-- <code>3h ago</code> 📦 released **v0.3.0** of [Emend](https://github.com/Abudora-0/Emend)
-- <code>6h ago</code> 🔀 opened PR #2 in [Beacon](https://github.com/Abudora-0/Beacon): 
-- <code>6h ago</code> 🔀 opened PR #1 in [Beacon](https://github.com/Abudora-0/Beacon): 
-- <code>18h ago</code> 📦 released **v0.2.0** of [Emend](https://github.com/Abudora-0/Emend)
-- <code>18h ago</code> ☕ poured **5** commits into [Emend](https://github.com/Abudora-0/Emend)
-- <code>3d ago</code> 📦 released **v0.2.0** of [Fettle](https://github.com/Abudora-0/Fettle)
+- <code>20h ago</code> ☕ poured **1** commit into [Emend](https://github.com/Abudora-0/Emend)
+- <code>20h ago</code> 📦 released **v0.3.0** of [Emend](https://github.com/Abudora-0/Emend)
+- <code>20h ago</code> ☕ poured **3** commits into [Emend](https://github.com/Abudora-0/Emend)
+- <code>23h ago</code> 🔀 opened PR #2 in [Beacon](https://github.com/Abudora-0/Beacon): 
+- <code>23h ago</code> ☕ poured **2** commits into [Beacon](https://github.com/Abudora-0/Beacon)
+- <code>24h ago</code> 🔀 opened PR #1 in [Beacon](https://github.com/Abudora-0/Beacon): 
 
 <br>
 
@@ -185,6 +185,6 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 <img src="https://komarev.com/ghpvc/?username=Abudora-0&label=visitors%20warmed%20up&color=f6c177&style=flat-square&labelColor=2a2540" alt="profile visitors">
 
-<sub>last brewed at 12:35 pm pkt, dec 13, 2026 · the window follows the real time and weather in lahore ☕</sub>
+<sub>last brewed at 5:54 am pkt, dec 14, 2026 · the window follows the real time and weather in lahore ☕</sub>
 
 </div>

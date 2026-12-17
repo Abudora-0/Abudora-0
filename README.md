@@ -16,7 +16,7 @@
 
 <br>
 
-<sub><i>😶‍🌫️ 10° and smoggy haze over lahore right now, the cat is asleep and the code is flowing</i></sub>
+<sub><i>😶‍🌫️ 8° and smoggy haze over lahore right now, the lamp is off and the kettle is on</i></sub>
 
 </div>
 
@@ -144,12 +144,12 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 ### 🌙 &nbsp;now brewing
 
-- <code>6h ago</code> 📦 released **v0.2.0** of [Quadra](https://github.com/Abudora-0/Quadra)
-- <code>17h ago</code> ☕ poured **1** commit into [binbo](https://github.com/Abudora-0/binbo)
-- <code>17h ago</code> 📦 released **v1.3.1** of [binbo](https://github.com/Abudora-0/binbo)
-- <code>17h ago</code> ☕ poured **2** commits into [binbo](https://github.com/Abudora-0/binbo)
-- <code>2d ago</code> 📦 released **v0.1.1** of [Quadra](https://github.com/Abudora-0/Quadra)
-- <code>2d ago</code> ☕ poured **1** commit into [Quadra](https://github.com/Abudora-0/Quadra)
+- <code>52m ago</code> ⭐ starred [HolyArrs](https://github.com/HolyArrs/HolyArrs)
+- <code>1h ago</code> ⭐ starred [ferdium-app](https://github.com/ferdium/ferdium-app)
+- <code>1h ago</code> ⭐ starred [iconger](https://github.com/rs4t/iconger)
+- <code>1h ago</code> ⭐ starred [orbit](https://github.com/Yasine8710/orbit)
+- <code>12h ago</code> 📦 released **v0.2.0** of [Quadra](https://github.com/Abudora-0/Quadra)
+- <code>23h ago</code> ☕ poured **1** commit into [binbo](https://github.com/Abudora-0/binbo)
 
 <br>
 
@@ -186,6 +186,6 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 <img src="https://komarev.com/ghpvc/?username=Abudora-0&label=visitors%20warmed%20up&color=f6c177&style=flat-square&labelColor=2a2540" alt="profile visitors">
 
-<sub>last brewed at 12:27 am pkt, dec 17, 2026 · the window follows the real time and weather in lahore ☕</sub>
+<sub>last brewed at 6:47 am pkt, dec 17, 2026 · the window follows the real time and weather in lahore ☕</sub>
 
 </div>

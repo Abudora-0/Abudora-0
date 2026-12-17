@@ -16,7 +16,7 @@
 
 <br>
 
-<sub><i>😶‍🌫️ 10° and smoggy haze over lahore right now, the cat is asleep and the code is flowing</i></sub>
+<sub><i>😶‍🌫️ 8° and smoggy haze over lahore right now, the cat is asleep and the code is flowing</i></sub>
 
 </div>
 
@@ -145,12 +145,12 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 ### 🌙 &nbsp;now brewing
 
-- <code>2h ago</code> 📦 released **v0.1.1** of [Nonet](https://github.com/Abudora-0/Nonet)
-- <code>4h ago</code> 📦 released **v0.1.0** of [Nonet](https://github.com/Abudora-0/Nonet)
-- <code>17h ago</code> ⭐ starred [HolyArrs](https://github.com/HolyArrs/HolyArrs)
-- <code>17h ago</code> ⭐ starred [ferdium-app](https://github.com/ferdium/ferdium-app)
-- <code>18h ago</code> ⭐ starred [iconger](https://github.com/rs4t/iconger)
-- <code>18h ago</code> ⭐ starred [orbit](https://github.com/Yasine8710/orbit)
+- <code>6h ago</code> 📦 released **v0.1.1** of [Nonet](https://github.com/Abudora-0/Nonet)
+- <code>9h ago</code> 📦 released **v0.1.0** of [Nonet](https://github.com/Abudora-0/Nonet)
+- <code>21h ago</code> ⭐ starred [HolyArrs](https://github.com/HolyArrs/HolyArrs)
+- <code>21h ago</code> ⭐ starred [ferdium-app](https://github.com/ferdium/ferdium-app)
+- <code>22h ago</code> ⭐ starred [iconger](https://github.com/rs4t/iconger)
+- <code>22h ago</code> ⭐ starred [orbit](https://github.com/Yasine8710/orbit)
 
 <br>
 
@@ -187,6 +187,6 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 <img src="https://komarev.com/ghpvc/?username=Abudora-0&label=visitors%20warmed%20up&color=f6c177&style=flat-square&labelColor=2a2540" alt="profile visitors">
 
-<sub>last brewed at 10:55 pm pkt, dec 17, 2026 · the window follows the real time and weather in lahore ☕</sub>
+<sub>last brewed at 3:06 am pkt, dec 18, 2026 · the window follows the real time and weather in lahore ☕</sub>
 
 </div>

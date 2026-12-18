@@ -16,7 +16,7 @@
 
 <br>
 
-<sub><i>⛅ 14° and a few lazy clouds over lahore right now, lamp on, second coffee poured</i></sub>
+<sub><i>😶‍🌫️ 12° and smoggy haze over lahore right now, the cat is asleep and the code is flowing</i></sub>
 
 </div>
 
@@ -145,12 +145,12 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 ### 🌙 &nbsp;now brewing
 
-- <code>6h ago</code> ☕ poured **1** commit into [Quadra](https://github.com/Abudora-0/Quadra)
-- <code>6h ago</code> 📦 released **v0.5.0** of [Emend](https://github.com/Abudora-0/Emend)
-- <code>8h ago</code> 📦 released **v0.1.3** of [Nonet](https://github.com/Abudora-0/Nonet)
-- <code>9h ago</code> 📦 released **v0.1.2** of [Nonet](https://github.com/Abudora-0/Nonet)
-- <code>21h ago</code> 📦 released **v0.1.1** of [Nonet](https://github.com/Abudora-0/Nonet)
-- <code>22h ago</code> ☕ poured **1** commit into [Nonet](https://github.com/Abudora-0/Nonet)
+- <code>13h ago</code> ☕ poured **1** commit into [Quadra](https://github.com/Abudora-0/Quadra)
+- <code>13h ago</code> 📦 released **v0.5.0** of [Emend](https://github.com/Abudora-0/Emend)
+- <code>15h ago</code> 📦 released **v0.1.3** of [Nonet](https://github.com/Abudora-0/Nonet)
+- <code>15h ago</code> ☕ poured **1** commit into [Nonet](https://github.com/Abudora-0/Nonet)
+- <code>16h ago</code> 📦 released **v0.1.2** of [Nonet](https://github.com/Abudora-0/Nonet)
+- <code>1d ago</code> 📦 released **v0.1.1** of [Nonet](https://github.com/Abudora-0/Nonet)
 
 <br>
 
@@ -187,6 +187,6 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 <img src="https://komarev.com/ghpvc/?username=Abudora-0&label=visitors%20warmed%20up&color=f6c177&style=flat-square&labelColor=2a2540" alt="profile visitors">
 
-<sub>last brewed at 5:46 pm pkt, dec 18, 2026 · the window follows the real time and weather in lahore ☕</sub>
+<sub>last brewed at 12:45 am pkt, dec 19, 2026 · the window follows the real time and weather in lahore ☕</sub>
 
 </div>

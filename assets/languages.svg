@@ -23,28 +23,28 @@
 <clipPath id="bar"><rect x="28" y="72" width="439" height="16" rx="8"/></clipPath>
 <rect x="28" y="72" width="439" height="16" rx="8" fill="#3a3354"/>
 <g clip-path="url(#bar)"><rect x="28.00" y="72" width="0" height="16" fill="#3178c6">
-    <animate attributeName="width" from="0" to="180.30" begin="0.00s" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.2 1" keyTimes="0;1"/>
+    <animate attributeName="width" from="0" to="180.16" begin="0.00s" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.2 1" keyTimes="0;1"/>
   </rect>
-<rect x="209.80" y="72" width="0" height="16" fill="#f1e05a">
-    <animate attributeName="width" from="0" to="69.56" begin="0.12s" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.2 1" keyTimes="0;1"/>
+<rect x="209.66" y="72" width="0" height="16" fill="#f1e05a">
+    <animate attributeName="width" from="0" to="69.51" begin="0.12s" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.2 1" keyTimes="0;1"/>
   </rect>
-<rect x="280.86" y="72" width="0" height="16" fill="#dea584">
-    <animate attributeName="width" from="0" to="54.17" begin="0.24s" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.2 1" keyTimes="0;1"/>
+<rect x="280.67" y="72" width="0" height="16" fill="#dea584">
+    <animate attributeName="width" from="0" to="54.19" begin="0.24s" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.2 1" keyTimes="0;1"/>
   </rect>
-<rect x="336.52" y="72" width="0" height="16" fill="#663399">
-    <animate attributeName="width" from="0" to="50.01" begin="0.36s" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.2 1" keyTimes="0;1"/>
+<rect x="336.36" y="72" width="0" height="16" fill="#663399">
+    <animate attributeName="width" from="0" to="49.98" begin="0.36s" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.2 1" keyTimes="0;1"/>
   </rect>
-<rect x="388.04" y="72" width="0" height="16" fill="#e34c26">
-    <animate attributeName="width" from="0" to="26.61" begin="0.48s" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.2 1" keyTimes="0;1"/>
+<rect x="387.84" y="72" width="0" height="16" fill="#e34c26">
+    <animate attributeName="width" from="0" to="26.57" begin="0.48s" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.2 1" keyTimes="0;1"/>
   </rect>
-<rect x="416.14" y="72" width="0" height="16" fill="#3572A5">
-    <animate attributeName="width" from="0" to="18.98" begin="0.60s" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.2 1" keyTimes="0;1"/>
+<rect x="415.91" y="72" width="0" height="16" fill="#3572A5">
+    <animate attributeName="width" from="0" to="19.13" begin="0.60s" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.2 1" keyTimes="0;1"/>
   </rect>
-<rect x="436.62" y="72" width="0" height="16" fill="#ff3e00">
-    <animate attributeName="width" from="0" to="9.05" begin="0.72s" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.2 1" keyTimes="0;1"/>
+<rect x="436.54" y="72" width="0" height="16" fill="#ff3e00">
+    <animate attributeName="width" from="0" to="9.06" begin="0.72s" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.2 1" keyTimes="0;1"/>
   </rect>
-<rect x="447.17" y="72" width="0" height="16" fill="#6e6690">
-    <animate attributeName="width" from="0" to="18.33" begin="0.84s" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.2 1" keyTimes="0;1"/>
+<rect x="447.10" y="72" width="0" height="16" fill="#6e6690">
+    <animate attributeName="width" from="0" to="18.40" begin="0.84s" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.2 1" keyTimes="0;1"/>
   </rect></g>
 <circle cx="37" cy="118" r="5.5" fill="#3178c6"/>
 <text x="50" y="122" font-size="13" fill="#f3e9d2">typescript</text>

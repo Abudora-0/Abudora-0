@@ -16,7 +16,7 @@
 
 <br>
 
-<sub><i>😶‍🌫️ 13° and smoggy haze over lahore right now, the lamp is off and the kettle is on</i></sub>
+<sub><i>⛅ 14° and a few lazy clouds over lahore right now, lamp on, second coffee poured</i></sub>
 
 </div>
 
@@ -82,10 +82,10 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 | # | track | liner notes | flavor | listen |
 |:-:|:--|:--|:--|:-:|
-| 01 | **[Nonet](https://github.com/Abudora-0/Nonet)** | A radial wheel and numpad launch codes for Windows. | rust | · |
-| 02 | **[Quadra](https://github.com/Abudora-0/Quadra)** | Free Windows app for university coursework: run 8 languages with a debugger, query SQLit… | typescript | [▶ live](https://quadra-desk.vercel.app) |
-| 03 | **[binbo](https://github.com/Abudora-0/binbo)** | A Windows desktop app for several Google Drive accounts in one place: browse files, watc… | rust | [▶ live](https://binbo-drive.vercel.app) |
-| 04 | **[Emend](https://github.com/Abudora-0/Emend)** | Offline save editor for Windows. Ren'Py, RPG Maker MV/MZ and JSON saves, with a backup b… | rust | [▶ live](https://emend-theta.vercel.app) |
+| 01 | **[Quadra](https://github.com/Abudora-0/Quadra)** | Free Windows app for university coursework: run 8 languages with a debugger, query SQLit… | typescript | [▶ live](https://quadra-desk.vercel.app) |
+| 02 | **[Emend](https://github.com/Abudora-0/Emend)** | Offline save editor for Windows. Ren'Py, RPG Maker MV/MZ and JSON saves, with a backup b… | rust | [▶ live](https://emend-theta.vercel.app) |
+| 03 | **[Nonet](https://github.com/Abudora-0/Nonet)** | A radial wheel and numpad launch codes for Windows. | rust | · |
+| 04 | **[binbo](https://github.com/Abudora-0/binbo)** | A Windows desktop app for several Google Drive accounts in one place: browse files, watc… | rust | [▶ live](https://binbo-drive.vercel.app) |
 | 05 | **[Beacon](https://github.com/Abudora-0/Beacon)** | A local dev-server control center for Windows  - scan a folder, and Beacon finds every p… | typescript | [▶ live](https://beacondev.vercel.app) |
 | 06 | **[Fettle](https://github.com/Abudora-0/Fettle)** | Tiny Windows tray app for battery health, drive SMART checks, cleanup, a disk space map… | rust | [▶ live](https://fettle-sable.vercel.app) |
 | 07 | **[Pluck](https://github.com/Abudora-0/Pluck)** | Search beside every Windows Open, Save and Select Folder dialog. Local only, no telemetry. | c# | [▶ live](https://pluck-ochre.vercel.app) |
@@ -145,12 +145,12 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 ### 🌙 &nbsp;now brewing
 
-- <code>56m ago</code> 📦 released **v0.1.3** of [Nonet](https://github.com/Abudora-0/Nonet)
-- <code>2h ago</code> 📦 released **v0.1.2** of [Nonet](https://github.com/Abudora-0/Nonet)
-- <code>13h ago</code> 📦 released **v0.1.1** of [Nonet](https://github.com/Abudora-0/Nonet)
-- <code>15h ago</code> ☕ poured **1** commit into [Nonet](https://github.com/Abudora-0/Nonet)
-- <code>16h ago</code> 📦 released **v0.1.0** of [Nonet](https://github.com/Abudora-0/Nonet)
-- <code>1d ago</code> ⭐ starred [HolyArrs](https://github.com/HolyArrs/HolyArrs)
+- <code>6h ago</code> ☕ poured **1** commit into [Quadra](https://github.com/Abudora-0/Quadra)
+- <code>6h ago</code> 📦 released **v0.5.0** of [Emend](https://github.com/Abudora-0/Emend)
+- <code>8h ago</code> 📦 released **v0.1.3** of [Nonet](https://github.com/Abudora-0/Nonet)
+- <code>9h ago</code> 📦 released **v0.1.2** of [Nonet](https://github.com/Abudora-0/Nonet)
+- <code>21h ago</code> 📦 released **v0.1.1** of [Nonet](https://github.com/Abudora-0/Nonet)
+- <code>22h ago</code> ☕ poured **1** commit into [Nonet](https://github.com/Abudora-0/Nonet)
 
 <br>
 
@@ -187,6 +187,6 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 <img src="https://komarev.com/ghpvc/?username=Abudora-0&label=visitors%20warmed%20up&color=f6c177&style=flat-square&labelColor=2a2540" alt="profile visitors">
 
-<sub>last brewed at 10:23 am pkt, dec 18, 2026 · the window follows the real time and weather in lahore ☕</sub>
+<sub>last brewed at 5:46 pm pkt, dec 18, 2026 · the window follows the real time and weather in lahore ☕</sub>
 
 </div>

@@ -16,7 +16,7 @@
 
 <br>
 
-<sub><i>😶‍🌫️ 20° and smoggy haze over lahore right now, a good time for deep work</i></sub>
+<sub><i>😶‍🌫️ 12° and smoggy haze over lahore right now, the cat is asleep and the code is flowing</i></sub>
 
 </div>
 
@@ -145,12 +145,12 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 ### 🌙 &nbsp;now brewing
 
+- <code>4h ago</code> 📦 released **v0.7.0** of [Emend](https://github.com/Abudora-0/Emend)
 - <code>2d ago</code> 📦 released **v0.6.0** of [Emend](https://github.com/Abudora-0/Emend)
 - <code>2d ago</code> ☕ poured **4** commits into [Emend](https://github.com/Abudora-0/Emend)
-- <code>2d ago</code> ☕ poured **1** commit into [Quadra](https://github.com/Abudora-0/Quadra)
-- <code>2d ago</code> 📦 released **v0.2.1** of [Quadra](https://github.com/Abudora-0/Quadra)
-- <code>2d ago</code> ☕ poured **2** commits into [Quadra](https://github.com/Abudora-0/Quadra)
-- <code>3d ago</code> 📦 released **v0.5.0** of [Emend](https://github.com/Abudora-0/Emend)
+- <code>3d ago</code> ☕ poured **1** commit into [Quadra](https://github.com/Abudora-0/Quadra)
+- <code>3d ago</code> 📦 released **v0.2.1** of [Quadra](https://github.com/Abudora-0/Quadra)
+- <code>3d ago</code> ☕ poured **1** commit into [Quadra](https://github.com/Abudora-0/Quadra)
 
 <br>
 
@@ -187,6 +187,6 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 <img src="https://komarev.com/ghpvc/?username=Abudora-0&label=visitors%20warmed%20up&color=f6c177&style=flat-square&labelColor=2a2540" alt="profile visitors">
 
-<sub>last brewed at 3:35 pm pkt, dec 21, 2026 · the window follows the real time and weather in lahore ☕</sub>
+<sub>last brewed at 2:03 am pkt, dec 22, 2026 · the window follows the real time and weather in lahore ☕</sub>
 
 </div>

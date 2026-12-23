@@ -12,7 +12,7 @@
 
 <br>
 
-<a href="https://abudora.netlify.app/"><img src="assets/buttons/portfolio.svg" height="40" alt="portfolio"></a> <a href="https://www.linkedin.com/in/m-abdullah-94367b3a1/"><img src="assets/buttons/linkedin.svg" height="40" alt="linkedin"></a> <a href="mailto:m.abdullah21306@gmail.com"><img src="assets/buttons/email.svg" height="40" alt="say hi"></a> <a href="https://x.com/Abudora0"><img src="assets/buttons/x.svg" height="40" alt="@abudora0"></a> <a href="https://instagram.com/abudora0"><img src="assets/buttons/instagram.svg" height="40" alt="instagram"></a>
+<a href="https://abudora.netlify.app/"><img src="assets/buttons/portfolio.svg" height="40" alt="portfolio"></a> <a href="https://www.linkedin.com/in/m-abdullah-94367b3a1/"><img src="assets/buttons/linkedin.svg" height="40" alt="linkedin"></a> <a href="mailto:abudora.dev@gmail.com"><img src="assets/buttons/email.svg" height="40" alt="say hi"></a> <a href="https://x.com/Abudora0"><img src="assets/buttons/x.svg" height="40" alt="@abudora0"></a> <a href="https://instagram.com/abudora0"><img src="assets/buttons/instagram.svg" height="40" alt="instagram"></a>
 
 <br>
 

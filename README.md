@@ -16,7 +16,7 @@
 
 <br>
 
-<sub><i>😶‍🌫️ 19° and smoggy haze over lahore right now, a good time for deep work</i></sub>
+<sub><i>😶‍🌫️ 12° and smoggy haze over lahore right now, the cat is asleep and the code is flowing</i></sub>
 
 </div>
 
@@ -82,25 +82,25 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 | # | track | liner notes | flavor | listen |
 |:-:|:--|:--|:--|:-:|
-| 01 | **[Web-Projects](https://github.com/Abudora-0/Web-Projects)** | 40 mini web projects built from scratch - browser games, productivity tools, UI clones a… | javascript | [▶ live](https://abudora-web.vercel.app) |
-| 02 | **[Bento](https://github.com/Abudora-0/Bento)** | Self-hosted bookmark manager in two pieces: a browser extension that captures tabs as co… | typescript | [▶ live](https://bentto.vercel.app/) |
-| 03 | **[Dead-Shooter](https://github.com/Abudora-0/Dead-Shooter)** | 2D zombie arcade shooter built in C# / Windows Forms | c# | · |
-| 04 | **[Kernal](https://github.com/Abudora-0/Kernal)** | GitHub Dev Dashboard analytics dashboard with contribution graphs, coding streaks, langu… | typescript | [▶ live](https://kernall.vercel.app/) |
-| 05 | **[Binge](https://github.com/Abudora-0/Binge)** | A full-stack video streaming web application built with Node.js, Express, EJS, and MySQL… | ejs | · |
-| 06 | **[Typeset](https://github.com/Abudora-0/Typeset)** | Zero-setup GitHub portfolio generator. Enter any username and get a beautiful, shareable… | typescript | [▶ live](https://typedset.vercel.app/) |
-| 07 | **[Veloci](https://github.com/Abudora-0/Veloci)** | A download manager for Windows: videos, large files and whole pages, with a Chrome and E… | python | [▶ live](https://velocii.vercel.app) |
-| 08 | **[Fettle](https://github.com/Abudora-0/Fettle)** | Tiny Windows tray app for battery health, drive SMART checks, cleanup, a disk space map… | rust | [▶ live](https://fettle-sable.vercel.app) |
-| 09 | **[Beacon](https://github.com/Abudora-0/Beacon)** | A local dev-server control center for Windows  - scan a folder, and Beacon finds every p… | typescript | [▶ live](https://beacondev.vercel.app) |
-| 10 | **[Jhalak](https://github.com/Abudora-0/Jhalak)** | Lightweight Windows viewer for video, images and PDF. Shows only the controls for the op… | svelte | [▶ live](https://jhalak-teal.vercel.app) |
-| 11 | **[Darzi](https://github.com/Abudora-0/Darzi)** | Windows desktop app that cuts, joins, converts and records video, offline | html | [▶ live](https://darzi-sand.vercel.app) |
-| 12 | **[Nonet](https://github.com/Abudora-0/Nonet)** | A radial wheel and numpad launch codes for Windows. | rust | · |
-| 13 | **[Quadra](https://github.com/Abudora-0/Quadra)** | Free Windows app for university coursework: run 8 languages with a debugger, query SQLit… | typescript | [▶ live](https://quadra-desk.vercel.app) |
-| 14 | **[Emend](https://github.com/Abudora-0/Emend)** | Offline save editor for Windows. Ren'Py, RPG Maker MV/MZ and JSON saves, with a backup b… | rust | [▶ live](https://emend-theta.vercel.app) |
-| 15 | **[Warren](https://github.com/Abudora-0/Warren)** | A local-first Windows app that finds every git repo on your PC, shows its state and hist… | rust | [▶ live](https://warren-psi.vercel.app) |
-| 16 | **[Pluck](https://github.com/Abudora-0/Pluck)** | Search beside every Windows Open, Save and Select Folder dialog. Local only, no telemetry. | c# | [▶ live](https://pluck-ochre.vercel.app) |
-| 17 | **[binbo](https://github.com/Abudora-0/binbo)** | A Windows desktop app for several Google Drive accounts in one place: browse files, watc… | rust | [▶ live](https://binbo-drive.vercel.app) |
+| 01 | **[binbo](https://github.com/Abudora-0/binbo)** | A Windows desktop app for several Google Drive accounts in one place: browse files, watc… | rust | [▶ live](https://binbo-drive.vercel.app) |
+| 02 | **[Web-Projects](https://github.com/Abudora-0/Web-Projects)** | 40 mini web projects built from scratch - browser games, productivity tools, UI clones a… | javascript | [▶ live](https://abudora-web.vercel.app) |
+| 03 | **[Bento](https://github.com/Abudora-0/Bento)** | Self-hosted bookmark manager in two pieces: a browser extension that captures tabs as co… | typescript | [▶ live](https://bentto.vercel.app/) |
+| 04 | **[Dead-Shooter](https://github.com/Abudora-0/Dead-Shooter)** | 2D zombie arcade shooter built in C# / Windows Forms | c# | · |
+| 05 | **[Kernal](https://github.com/Abudora-0/Kernal)** | GitHub Dev Dashboard analytics dashboard with contribution graphs, coding streaks, langu… | typescript | [▶ live](https://kernall.vercel.app/) |
+| 06 | **[Binge](https://github.com/Abudora-0/Binge)** | A full-stack video streaming web application built with Node.js, Express, EJS, and MySQL… | ejs | · |
+| 07 | **[Typeset](https://github.com/Abudora-0/Typeset)** | Zero-setup GitHub portfolio generator. Enter any username and get a beautiful, shareable… | typescript | [▶ live](https://typedset.vercel.app/) |
+| 08 | **[Veloci](https://github.com/Abudora-0/Veloci)** | A download manager for Windows: videos, large files and whole pages, with a Chrome and E… | python | [▶ live](https://velocii.vercel.app) |
+| 09 | **[Fettle](https://github.com/Abudora-0/Fettle)** | Tiny Windows tray app for battery health, drive SMART checks, cleanup, a disk space map… | rust | [▶ live](https://fettle-sable.vercel.app) |
+| 10 | **[Beacon](https://github.com/Abudora-0/Beacon)** | A local dev-server control center for Windows  - scan a folder, and Beacon finds every p… | typescript | [▶ live](https://beacondev.vercel.app) |
+| 11 | **[Jhalak](https://github.com/Abudora-0/Jhalak)** | Lightweight Windows viewer for video, images and PDF. Shows only the controls for the op… | svelte | [▶ live](https://jhalak-teal.vercel.app) |
+| 12 | **[Darzi](https://github.com/Abudora-0/Darzi)** | Windows desktop app that cuts, joins, converts and records video, offline | html | [▶ live](https://darzi-sand.vercel.app) |
+| 13 | **[Nonet](https://github.com/Abudora-0/Nonet)** | A radial wheel and numpad launch codes for Windows. | rust | · |
+| 14 | **[Quadra](https://github.com/Abudora-0/Quadra)** | Free Windows app for university coursework: run 8 languages with a debugger, query SQLit… | typescript | [▶ live](https://quadra-desk.vercel.app) |
+| 15 | **[Emend](https://github.com/Abudora-0/Emend)** | Offline save editor for Windows. Ren'Py, RPG Maker MV/MZ and JSON saves, with a backup b… | rust | [▶ live](https://emend-theta.vercel.app) |
+| 16 | **[Warren](https://github.com/Abudora-0/Warren)** | A local-first Windows app that finds every git repo on your PC, shows its state and hist… | rust | [▶ live](https://warren-psi.vercel.app) |
+| 17 | **[Pluck](https://github.com/Abudora-0/Pluck)** | Search beside every Windows Open, Save and Select Folder dialog. Local only, no telemetry. | c# | [▶ live](https://pluck-ochre.vercel.app) |
 | 18 | **[Shiori](https://github.com/Abudora-0/Shiori)** | Local-first anime, manga, manhwa and manhua tracker - import from AniList/MyAnimeList/Ki… | typescript | [▶ live](https://shiorii.vercel.app/) |
-| 19 | **[Portfolio](https://github.com/Abudora-0/Portfolio)** | My portfolio: a standard site for a quick look, and a 3D Lahore street you can walk thro… | html | [▶ live](https://abudora.netlify.app/) |
+| 19 | **[Portfolio](https://github.com/Abudora-0/Portfolio)** | Portfolio of Abdullah Akbar, full stack developer. A standard site for a quick look, and… | typescript | [▶ live](https://abudora.netlify.app/) |
 | 20 | **[Summer-Projects](https://github.com/Abudora-0/Summer-Projects)** | A full stack developer with a shipping problem. Nine products designed, built and deploy… | typescript | [▶ live](https://abudora-summer.vercel.app) |
 | 21 | **[Resume-Projects](https://github.com/Abudora-0/Resume-Projects)** | Eight shipped products, eight distinct design languages, one exhibition catalogue. Next.… | typescript | [▶ live](https://abudora-resume.vercel.app) |
 | 22 | **[Mern-Projects](https://github.com/Abudora-0/Mern-Projects)** | A showcase of full-stack web applications built with the MERN stack and modern web techn… | html | [▶ live](https://abudora-mern.netlify.app/) |
@@ -145,12 +145,12 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 ### 🌙 &nbsp;now brewing
 
-- <code>2h ago</code> 📦 released **v1.3.0** of [Jhalak](https://github.com/Abudora-0/Jhalak)
-- <code>7h ago</code> 📦 released **v1.2.2** of [Darzi](https://github.com/Abudora-0/Darzi)
-- <code>7h ago</code> ☕ poured **1** commit into [Pluck](https://github.com/Abudora-0/Pluck)
-- <code>7h ago</code> ☕ poured **1** commit into [Emend](https://github.com/Abudora-0/Emend)
-- <code>7h ago</code> ☕ poured **3** commits into [Pluck](https://github.com/Abudora-0/Pluck)
-- <code>7h ago</code> ☕ poured **3** commits into [Nonet](https://github.com/Abudora-0/Nonet)
+- <code>8h ago</code> 📦 released **v1.5.0** of [binbo](https://github.com/Abudora-0/binbo)
+- <code>11h ago</code> 📦 released **v1.3.0** of [Jhalak](https://github.com/Abudora-0/Jhalak)
+- <code>13h ago</code> ☕ poured **1** commit into [Summer-Projects](https://github.com/Abudora-0/Summer-Projects)
+- <code>13h ago</code> ☕ poured **1** commit into [Resume-Projects](https://github.com/Abudora-0/Resume-Projects)
+- <code>15h ago</code> 📦 released **v1.2.2** of [Darzi](https://github.com/Abudora-0/Darzi)
+- <code>15h ago</code> ☕ poured **1** commit into [Pluck](https://github.com/Abudora-0/Pluck)
 
 <br>
 
@@ -187,6 +187,6 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 <img src="https://komarev.com/ghpvc/?username=Abudora-0&label=visitors%20warmed%20up&color=f6c177&style=flat-square&labelColor=2a2540" alt="profile visitors">
 
-<sub>last brewed at 3:15 pm pkt, dec 23, 2026 · the window follows the real time and weather in lahore ☕</sub>
+<sub>last brewed at 11:59 pm pkt, dec 23, 2026 · the window follows the real time and weather in lahore ☕</sub>
 
 </div>

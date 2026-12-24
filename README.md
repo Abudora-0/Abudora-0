@@ -16,7 +16,7 @@
 
 <br>
 
-<sub><i>😶‍🌫️ 20° and smoggy haze over lahore right now, a good time for deep work</i></sub>
+<sub><i>😶‍🌫️ 13° and smoggy haze over lahore right now, the cat is asleep and the code is flowing</i></sub>
 
 </div>
 
@@ -145,12 +145,12 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 ### 🌙 &nbsp;now brewing
 
-- <code>23h ago</code> 📦 released **v1.5.0** of [binbo](https://github.com/Abudora-0/binbo)
+- <code>1d ago</code> ☕ poured **1** commit into [binbo](https://github.com/Abudora-0/binbo)
+- <code>1d ago</code> 📦 released **v1.5.0** of [binbo](https://github.com/Abudora-0/binbo)
 - <code>1d ago</code> ☕ poured **2** commits into [Binge](https://github.com/Abudora-0/Binge)
 - <code>1d ago</code> ☕ poured **16** commits into [Veloci](https://github.com/Abudora-0/Veloci)
-- <code>1d ago</code> ☕ poured **1** commit into [Beacon](https://github.com/Abudora-0/Beacon)
-- <code>1d ago</code> ☕ poured **1** commit into [Warren](https://github.com/Abudora-0/Warren)
-- <code>1d ago</code> ☕ poured **1** commit into [Quadra](https://github.com/Abudora-0/Quadra)
+- <code>1d ago</code> ☕ poured **1** commit into [Pluck](https://github.com/Abudora-0/Pluck)
+- <code>1d ago</code> ☕ poured **1** commit into [binbo](https://github.com/Abudora-0/binbo)
 
 <br>
 
@@ -187,6 +187,6 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 <img src="https://komarev.com/ghpvc/?username=Abudora-0&label=visitors%20warmed%20up&color=f6c177&style=flat-square&labelColor=2a2540" alt="profile visitors">
 
-<sub>last brewed at 3:24 pm pkt, dec 24, 2026 · the window follows the real time and weather in lahore ☕</sub>
+<sub>last brewed at 11:44 pm pkt, dec 24, 2026 · the window follows the real time and weather in lahore ☕</sub>
 
 </div>

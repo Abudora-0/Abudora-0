@@ -16,7 +16,7 @@
 
 <br>
 
-<sub><i>😶‍🌫️ 12° and smoggy haze over lahore right now, the cat is asleep and the code is flowing</i></sub>
+<sub><i>😶‍🌫️ 11° and smoggy haze over lahore right now, the cat is asleep and the code is flowing</i></sub>
 
 </div>
 
@@ -146,12 +146,12 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 ### 🌙 &nbsp;now brewing
 
-- <code>1h ago</code> 📦 released **v1.5.0** of [Jhalak](https://github.com/Abudora-0/Jhalak)
-- <code>2h ago</code> 📦 released **android-v1.0.0** of [Jhalak](https://github.com/Abudora-0/Jhalak)
-- <code>4h ago</code> 📦 released **v1.4.0** of [Jhalak](https://github.com/Abudora-0/Jhalak)
-- <code>8h ago</code> 📦 released **v0.4.0** of [Veloci](https://github.com/Abudora-0/Veloci)
-- <code>11h ago</code> 📦 released **v0.1.6** of [Nonet](https://github.com/Abudora-0/Nonet)
-- <code>12h ago</code> 📦 released **v0.1.5** of [Nonet](https://github.com/Abudora-0/Nonet)
+- <code>5h ago</code> 📦 released **v1.5.0** of [Jhalak](https://github.com/Abudora-0/Jhalak)
+- <code>6h ago</code> 📦 released **android-v1.0.0** of [Jhalak](https://github.com/Abudora-0/Jhalak)
+- <code>8h ago</code> 📦 released **v1.4.0** of [Jhalak](https://github.com/Abudora-0/Jhalak)
+- <code>8h ago</code> ☕ poured **1** commit into [Jhalak](https://github.com/Abudora-0/Jhalak)
+- <code>12h ago</code> 📦 released **v0.4.0** of [Veloci](https://github.com/Abudora-0/Veloci)
+- <code>15h ago</code> 📦 released **v0.1.6** of [Nonet](https://github.com/Abudora-0/Nonet)
 
 <br>
 
@@ -188,6 +188,6 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 <img src="https://komarev.com/ghpvc/?username=Abudora-0&label=visitors%20warmed%20up&color=f6c177&style=flat-square&labelColor=2a2540" alt="profile visitors">
 
-<sub>last brewed at 10:40 pm pkt, dec 26, 2026 · the window follows the real time and weather in lahore ☕</sub>
+<sub>last brewed at 2:50 am pkt, dec 27, 2026 · the window follows the real time and weather in lahore ☕</sub>
 
 </div>

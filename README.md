@@ -16,7 +16,7 @@
 
 <br>
 
-<sub><i>😶‍🌫️ 7° and smoggy haze over lahore right now, the cat is asleep and the code is flowing</i></sub>
+<sub><i>😶‍🌫️ 15° and smoggy haze over lahore right now, a good time for deep work</i></sub>
 
 </div>
 
@@ -147,12 +147,12 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 ### 🌙 &nbsp;now brewing
 
-- <code>6h ago</code> 📦 released **v0.2.0** of [Kakurega](https://github.com/Abudora-0/Kakurega)
-- <code>10h ago</code> ☕ poured **1** commit into [Dossier](https://github.com/Abudora-0/Dossier)
-- <code>17h ago</code> ☕ poured **1** commit into [Morphly](https://github.com/Abudora-0/Morphly)
-- <code>21h ago</code> 📦 released **v1.2.0** of [Bento](https://github.com/Abudora-0/Bento)
-- <code>1d ago</code> 📦 released **v1.1.1** of [Parda](https://github.com/Abudora-0/Parda)
-- <code>1d ago</code> ☕ poured **1** commit into [Parda](https://github.com/Abudora-0/Parda)
+- <code>3h ago</code> ⭐ starred [madoyomi](https://github.com/james-tanuwidjaja/madoyomi)
+- <code>5h ago</code> 📦 released **v0.3.0** of [Kakurega](https://github.com/Abudora-0/Kakurega)
+- <code>15h ago</code> 📦 released **v0.2.0** of [Kakurega](https://github.com/Abudora-0/Kakurega)
+- <code>19h ago</code> ☕ poured **1** commit into [Dossier](https://github.com/Abudora-0/Dossier)
+- <code>21h ago</code> ☕ poured **1** commit into [Morphly](https://github.com/Abudora-0/Morphly)
+- <code>23h ago</code> ☕ poured **1** commit into [Cortex](https://github.com/Abudora-0/Cortex)
 
 <br>
 
@@ -189,6 +189,6 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 <img src="https://komarev.com/ghpvc/?username=Abudora-0&label=visitors%20warmed%20up&color=f6c177&style=flat-square&labelColor=2a2540" alt="profile visitors">
 
-<sub>last brewed at 3:28 am pkt, dec 29, 2026 · the window follows the real time and weather in lahore ☕</sub>
+<sub>last brewed at 12:07 pm pkt, dec 29, 2026 · the window follows the real time and weather in lahore ☕</sub>
 
 </div>

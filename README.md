@@ -72,7 +72,7 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 <a href="https://kanzenn.vercel.app"><img src="assets/tapes/kanzen.svg" width="49%" alt="Kanzen: one dashboard for anime, manga, books & movies"></a>
 <a href="https://cortexlms.vercel.app/"><img src="assets/tapes/cortex.svg" width="49%" alt="Cortex: your whole UET semester: marks, CGPA lab, timetable"></a>
 <a href="https://wakaruu.vercel.app/"><img src="assets/tapes/wakaru.svg" width="49%" alt="Wakaru: dialect-aware translator & raw manga reader extension"></a>
-<a href="https://nexus-chatboot.vercel.app"><img src="assets/tapes/nexus.svg" width="49%" alt="Nexus: chat with your PDFs, RAG running fully local"></a>
+<a href="https://nexus-neural-archive.vercel.app"><img src="assets/tapes/nexus.svg" width="49%" alt="Nexus: chat with your PDFs, RAG running fully local"></a>
 <a href="https://beacondev.vercel.app"><img src="assets/tapes/beacon.svg" width="49%" alt="Beacon: control center for every local dev server on windows"></a>
 </p>
 
@@ -101,7 +101,7 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 | 17 | **[Wanderlens](https://github.com/Abudora-0/Wanderlens)** | Spin the globe, pick anywhere on Earth, and discover the best places to visit there. Nex… | typescript | [▶ live](https://wanderlenss.vercel.app) |
 | 18 | **[Typeset](https://github.com/Abudora-0/Typeset)** | Zero-setup GitHub portfolio generator. Enter any username and get a beautiful, shareable… | typescript | [▶ live](https://typedset.vercel.app/) |
 | 19 | **[Tessera](https://github.com/Abudora-0/Tessera)** | A generative wallpaper studio. Draw wallpapers from a seed and export them pixel perfect… | typescript | [▶ live](https://tesseera.vercel.app) |
-| 20 | **[Nexus](https://github.com/Abudora-0/Nexus)** | Document chat app powered by RAG - upload PDFs and ask questions. Runs fully local via O… | css | [▶ live](https://nexus-chatboot.vercel.app) |
+| 20 | **[Nexus](https://github.com/Abudora-0/Nexus)** | Document chat app powered by RAG - upload PDFs and ask questions. Runs fully local via O… | css | [▶ live](https://nexus-neural-archive.vercel.app) |
 | 21 | **[Kernal](https://github.com/Abudora-0/Kernal)** | GitHub Dev Dashboard analytics dashboard with contribution graphs, coding streaks, langu… | typescript | [▶ live](https://kernall.vercel.app/) |
 | 22 | **[Dossier](https://github.com/Abudora-0/Dossier)** | Kanban board for tracking job applications through every hiring stage, with drag-and-dro… | typescript | [▶ live](https://dosssier.vercel.app/) |
 | 23 | **[Dish-It](https://github.com/Abudora-0/Dish-It)** | An animated recipe kitchen for food, shakes and drinks. Explore by flavor and mood, cook… | typescript | [▶ live](https://dish-itt.vercel.app) |

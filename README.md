@@ -16,7 +16,7 @@
 
 <br>
 
-<sub><i>😶‍🌫️ 7° and smoggy haze over lahore right now, the cat is asleep and the code is flowing</i></sub>
+<sub><i>😶‍🌫️ 13° and smoggy haze over lahore right now, a good time for deep work</i></sub>
 
 </div>
 
@@ -147,12 +147,12 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 ### 🌙 &nbsp;now brewing
 
-- <code>10h ago</code> ☕ poured **1** commit into [Warren](https://github.com/Abudora-0/Warren)
-- <code>10h ago</code> ☕ poured **1** commit into [Parda](https://github.com/Abudora-0/Parda)
-- <code>10h ago</code> ☕ poured **1** commit into [Shiori](https://github.com/Abudora-0/Shiori)
-- <code>10h ago</code> ☕ poured **1** commit into [Veloci](https://github.com/Abudora-0/Veloci)
-- <code>10h ago</code> ☕ poured **1** commit into [Fettle](https://github.com/Abudora-0/Fettle)
-- <code>20h ago</code> ⭐ starred [madoyomi](https://github.com/james-tanuwidjaja/madoyomi)
+- <code>17h ago</code> ☕ poured **1** commit into [Warren](https://github.com/Abudora-0/Warren)
+- <code>17h ago</code> ☕ poured **1** commit into [Parda](https://github.com/Abudora-0/Parda)
+- <code>17h ago</code> ☕ poured **1** commit into [Shiori](https://github.com/Abudora-0/Shiori)
+- <code>17h ago</code> ☕ poured **1** commit into [Veloci](https://github.com/Abudora-0/Veloci)
+- <code>17h ago</code> ☕ poured **1** commit into [Fettle](https://github.com/Abudora-0/Fettle)
+- <code>1d ago</code> ⭐ starred [madoyomi](https://github.com/james-tanuwidjaja/madoyomi)
 
 <br>
 
@@ -189,6 +189,6 @@ i like software that feels calm to use: no accounts you didn't ask for, no telem
 
 <img src="https://komarev.com/ghpvc/?username=Abudora-0&label=visitors%20warmed%20up&color=f6c177&style=flat-square&labelColor=2a2540" alt="profile visitors">
 
-<sub>last brewed at 4:38 am pkt, dec 30, 2026 · the window follows the real time and weather in lahore ☕</sub>
+<sub>last brewed at 11:27 am pkt, dec 30, 2026 · the window follows the real time and weather in lahore ☕</sub>
 
 </div>
